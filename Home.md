@@ -1,5 +1,10 @@
-[Welcome to the zx-spectrum wiki!
-](https://github.com/barionleg/zx-spectrum/wiki/Home/)
+[Welcome to the zx-spectrum wiki!](https://github.com/barionleg/zx-spectrum/wiki/Home/)
+
+СЕМЯ ВОСПАМИНАНИЯ ОРДИНАтОР 
+
+СКОМПОЗАРх
+
+![image](https://github.com/user-attachments/assets/fd9538fc-0c7e-4399-b066-7c01f2a7c2b5)
 
 https://barionleg.github.io/zx-spectrum/catalog.html
 
